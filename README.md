@@ -1,2 +1,2 @@
-# BlogDiscussions
-Blog Discussions 
+# Blog Comments
+Blog Comments 
